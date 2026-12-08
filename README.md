@@ -6,6 +6,18 @@ It doesn't emulate anything. XBLIGs are .NET programs, so XbligPort unpacks the 
 
 > You need your own game packages, for example copied from your Xbox 360's hard drive. This project doesn't include or download any games.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/castleminer.png" alt="CastleMiner title menu"><br><b>CastleMiner</b></td>
+    <td align="center" width="50%"><img src="docs/screenshots/zombies.png" alt="I MAED A GAM3 W1TH ZOMB1ES 1N IT!!!1 four-player join screen"><br><b>I MAED A GAM3 W1TH ZOMB1ES 1N IT!!!1</b></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="docs/screenshots/retro-racer-combat.png" alt="Retro Racer Combat title menu" width="60%"><br><b>Retro Racer Combat</b> by <a href="https://github.com/FlumpStudios">FlumpStudios</a></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Whole-package conversion:** reads STFS/LIVE packages directly, including XNA 3.1 and 4.0 games, embedded content, XACT audio, WMV video (through FFmpeg), and Xbox 360 shader microcode (translated to HLSL automatically).
