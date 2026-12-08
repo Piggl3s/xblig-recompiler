@@ -1,0 +1,13 @@
+# Downloaded by setup.bat
+deps/
+# Build output
+tool/
+release/
+bin/
+obj/
+*.log
+# Never commit games or converted games
+Converted/
+Games/
+# Valve's Steamworks library (users supply their own)
+steam_api*.dll

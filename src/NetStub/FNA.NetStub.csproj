@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- SDK-style build of https://github.com/FNA-XNA/FNA.NetStub (Xbox LIVE / GamerServices / Net stubs) -->
+  <PropertyGroup>
+    <TargetFramework>net40</TargetFramework>
+    <AssemblyName>FNA.NetStub</AssemblyName>
+    <RootNamespace>Microsoft.Xna.Framework.Net</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);CS0067;CS0168;CS0169;CS0414;CS0649;CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\deps\FNA.NetStub\**\*.cs" Exclude="..\..\deps\FNA.NetStub\**\obj\**;..\..\deps\FNA.NetStub\**\bin\**;..\..\deps\FNA.NetStub\src\GamerServices\Guide.cs;..\..\deps\FNA.NetStub\src\Net\NetworkSession.cs;..\..\deps\FNA.NetStub\src\Net\LocalNetworkGamer.cs;..\..\deps\FNA.NetStub\src\Net\NetworkSessionProperties.cs;..\..\deps\FNA.NetStub\src\GamerServices\GamerProfile.cs;..\..\deps\FNA.NetStub\src\Net\NetworkGamer.cs;..\..\deps\FNA.NetStub\src\Net\NetworkMachine.cs;..\..\deps\FNA.NetStub\src\Net\AvailableNetworkSession.cs;..\..\deps\FNA.NetStub\src\GamerServices\GamerServicesDispatcher.cs;..\..\deps\FNA.NetStub\src\Avatar\AvatarRenderer.cs" />
+    <!-- XbligPort fixes: async Guide operations complete and call back; message boxes work; NetworkSession plays over UDP (System Link / online) -->
+    <Compile Include="Patched\*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\deps\FNA\FNA.NetFramework.csproj" />
+  </ItemGroup>
+</Project>
